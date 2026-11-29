@@ -1,0 +1,10 @@
+# Log files
+Safaynta-Log.txt
+*.log
+
+# Empty junk backup (user data)
+Empty-Junk/
+
+# Windows
+Thumbs.db
+Desktop.ini
